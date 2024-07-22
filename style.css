@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+.stopwatch {
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.display {
+    font-size: 15em;
+    color: darkblue;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+}
+
+.button {
+    padding: 15px 30px;
+    font-size: 1.5em;
+    color: white;
+    background-color: darkblue;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    margin: 0 5px;
+}
+
+.button:hover, .button:focus {
+    background-color: white;
+    color: darkblue;
+}
